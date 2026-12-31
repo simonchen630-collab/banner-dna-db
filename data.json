@@ -44,7 +44,8 @@
    "visual_dna": {
     "color_palette": "主色粉紅漸層 #F7A8C4→#FCE4EC，輔色奶油白 #FFF6EE、薄荷綠 #9AD1B5，點綴橘 #F28C28",
     "lighting": "均勻柔和的插畫光，無強陰影，低對比高明度，輕盈節慶感"
-   }
+   },
+   "image_file": "images/bn_001.jpg"
   },
   {
    "aspect_hint": {
@@ -77,7 +78,8 @@
    "visual_dna": {
     "color_palette": "主色深藍 #1B2A6B，輔色金黃 #FFC93C，點綴紅 #E63946、白 #FFFFFF",
     "lighting": "夜景氛圍，煙火點光源裝飾，高對比，熱鬧喜慶"
-   }
+   },
+   "image_file": "images/bn_002.png"
   },
   {
    "aspect_hint": {
@@ -109,7 +111,8 @@
    "visual_dna": {
     "color_palette": "主色正紅 #D90429，輔色奶油白 #FFF3E0，點綴金 #F4B942",
     "lighting": "平面色塊無陰影，靠紅白對比聚焦，鮮明直接"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -142,7 +145,8 @@
    "visual_dna": {
     "color_palette": "主色紅 #C1121F，輔色深紅 #780000，點綴金黃 #FFD166、奶油白 #FFF8E7",
     "lighting": "放射狀背景營造中心光感，高飽和，節慶張力強"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -173,7 +177,8 @@
    "visual_dna": {
     "color_palette": "主色紅 #E03131，輔色粉 #FFD6D6，點綴金 #E8A317",
     "lighting": "平面插畫，柔和漸層底，低陰影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -205,7 +210,8 @@
    "visual_dna": {
     "color_palette": "主色薄荷綠 #B8E6D5，輔色白 #FFFFFF，點綴深綠 #1F7A5C、橘 #F2994A",
     "lighting": "明亮平面光，清新低對比"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -237,7 +243,8 @@
    "visual_dna": {
     "color_palette": "主色紅 #D7263D，輔色粉橘 #FFB4A2，點綴金 #FFC857",
     "lighting": "平面色塊，高飽和對比，喜慶熱鬧"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -269,7 +276,8 @@
    "visual_dna": {
     "color_palette": "主色紫 #6C2BD9，輔色淺紫 #C4B5FD，點綴黃 #FDE68A",
     "lighting": "深底亮字，插畫元素以亮色跳出，中高對比"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -302,7 +310,8 @@
    "visual_dna": {
     "color_palette": "主色天藍 #2D9CDB，輔色深藍 #1B4F9C，點綴金黃 #FFC93C",
     "lighting": "明亮均勻，插畫金幣以高光點綴，清爽活潑"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -334,7 +343,8 @@
    "visual_dna": {
     "color_palette": "主色鵝黃 #FFE29A，輔色白 #FFFFFF，點綴橘紅 #F06543",
     "lighting": "柔和平面光，低陰影，溫暖輕快"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -366,7 +376,8 @@
    "visual_dna": {
     "color_palette": "主色紫 #5B2CB4，輔色粉 #F9C6E0，點綴金黃 #FFD166",
     "lighting": "深底襯托亮色轉盤，遊戲感強，中高對比"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -398,7 +409,8 @@
    "visual_dna": {
     "color_palette": "主色紅 #C81D25，輔色奶油 #FFF1D6，點綴金 #E9B44C",
     "lighting": "平面插畫，暖色調，節慶氛圍濃厚"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -430,7 +442,8 @@
    "visual_dna": {
     "color_palette": "主色橘 #EE4D2D→#FF8A5B，輔色奶油白 #FFF4E5，點綴金 #FFC93C、深紅 #B23A1F",
     "lighting": "柔和立體光，禮物盒有輕微投影，溫暖高飽和"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -463,7 +476,8 @@
    "visual_dna": {
     "color_palette": "黑#111111、金#C9A227、紅#B91C1C",
     "lighting": "中央聚光、高對比"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -497,7 +511,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、金#F2C14E、白#FFFFFF",
     "lighting": "正面明亮、節慶暖光"
-   }
+   },
+   "image_file": "images/bn_015.jpg"
   },
   {
    "aspect_hint": {
@@ -530,7 +545,8 @@
    "visual_dna": {
     "color_palette": "深藍#123A7A、黃#FFC400、紅#E63946",
     "lighting": "夜空點光、平面無陰影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -563,7 +579,8 @@
    "visual_dna": {
     "color_palette": "粉#F7C8D8、薄荷#9AD6C2、黃#FFD166",
     "lighting": "均勻日光、柔和陰影"
-   }
+   },
+   "image_file": "images/bn_017.jpg"
   },
   {
    "aspect_hint": {
@@ -596,7 +613,8 @@
    "visual_dna": {
     "color_palette": "紅#B91C1C、米白#FFF3D6、金#E8B33D",
     "lighting": "正面棚光"
-   }
+   },
+   "image_file": "images/bn_018.jpg"
   },
   {
    "aspect_hint": {
@@ -629,7 +647,8 @@
    "visual_dna": {
     "color_palette": "橘#F97316、深藍#1E3A5F、白#FFFFFF",
     "lighting": "側光、螢幕自發光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -662,7 +681,8 @@
    "visual_dna": {
     "color_palette": "墨綠#0F3D3E、金#C9A227、紅#A61C1C",
     "lighting": "低照度聚光"
-   }
+   },
+   "image_file": "images/bn_020.jpg"
   },
   {
    "aspect_hint": {
@@ -695,7 +715,8 @@
    "visual_dna": {
     "color_palette": "深藍#14213D、紅#D90429、金#FCA311",
     "lighting": "派對閃光、高對比"
-   }
+   },
+   "image_file": "images/bn_021.jpg"
   },
   {
    "aspect_hint": {
@@ -728,7 +749,8 @@
    "visual_dna": {
     "color_palette": "淺藍#DCEEFF、白#FFFFFF、橘#FF8A3D",
     "lighting": "明亮均勻光"
-   }
+   },
+   "image_file": "images/bn_022.jpg"
   },
   {
    "aspect_hint": {
@@ -761,7 +783,8 @@
    "visual_dna": {
     "color_palette": "紅#A41623、金#D4A017、米#FFF1D6",
     "lighting": "暖色棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -794,7 +817,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、白#FFFFFF、金#F2C14E",
     "lighting": "明亮正面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -827,7 +851,8 @@
    "visual_dna": {
     "color_palette": "冰藍#BFE3F2、白#FFFFFF、紅#D64545",
     "lighting": "冷調日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -860,7 +885,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、金#F6C453、白#FFFFFF",
     "lighting": "平面插畫無方向光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -893,7 +919,8 @@
    "visual_dna": {
     "color_palette": "藍綠#2A9D8F、黃#FFD166、白#FFFFFF",
     "lighting": "平面均勻光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -926,7 +953,8 @@
    "visual_dna": {
     "color_palette": "綠#43AA8B、米#FFF3D6、橘#F9844A",
     "lighting": "平面日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -959,7 +987,8 @@
    "visual_dna": {
     "color_palette": "紫#7B5EA7、粉#F4C2D8、白#FFFFFF",
     "lighting": "平面無陰影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -992,7 +1021,8 @@
    "visual_dna": {
     "color_palette": "藍#3A86FF、白#FFFFFF、紅#EF476F",
     "lighting": "平面冷光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1025,7 +1055,8 @@
    "visual_dna": {
     "color_palette": "米#F7E8C3、金#E0A526、紅#B91C1C",
     "lighting": "柔和平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1058,7 +1089,8 @@
    "visual_dna": {
     "color_palette": "紅#B91C1C、白#FFFFFF、藍#2A6F97",
     "lighting": "平面加棚光混合"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1091,7 +1123,8 @@
    "visual_dna": {
     "color_palette": "綠#2E7D5B、米#F4EAD5、黃#E9C46A",
     "lighting": "柔和日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1124,7 +1157,8 @@
    "visual_dna": {
     "color_palette": "紅#C0392B、木色#C89B6A、白#FFFFFF",
     "lighting": "暖色室內光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1157,7 +1191,8 @@
    "visual_dna": {
     "color_palette": "粉#F7A8C4、桃#FFD6A5、白#FFFFFF",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1190,7 +1225,8 @@
    "visual_dna": {
     "color_palette": "藍綠#7FC8BC、白#FFFFFF、紅#E4572E",
     "lighting": "冷調平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1223,7 +1259,8 @@
    "visual_dna": {
     "color_palette": "粉#F9C5D5、紅#D64550、金#F2C14E",
     "lighting": "平面均勻光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1256,7 +1293,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、米#FFF3D6、金#E8B33D",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1289,7 +1327,8 @@
    "visual_dna": {
     "color_palette": "粉#F6D5E0、白#FFFFFF、金#D4A017",
     "lighting": "柔光棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1322,7 +1361,8 @@
    "visual_dna": {
     "color_palette": "紅#B91C1C、金#E8B33D、白#FFFFFF",
     "lighting": "聚光棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1355,7 +1395,8 @@
    "visual_dna": {
     "color_palette": "藍#1D6FB8、白#FFFFFF、黃#FFC400",
     "lighting": "冷色棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1388,7 +1429,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、金#F2C14E、黑#222222",
     "lighting": "高對比棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1421,7 +1463,8 @@
    "visual_dna": {
     "color_palette": "深綠#14532D、紅#C0392B、米#FFF3D6",
     "lighting": "夜景暖窗光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1454,7 +1497,8 @@
    "visual_dna": {
     "color_palette": "黃#FFD23F、橘#F9844A、白#FFFFFF",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1487,7 +1531,8 @@
    "visual_dna": {
     "color_palette": "黑#222222、藍#3A86FF、白#FFFFFF",
     "lighting": "側逆光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1520,7 +1565,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、金#F2C14E、米#FFF8E7",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1552,7 +1598,8 @@
    "visual_dna": {
     "color_palette": "黃#FFDB00、藍#0058A3、白#FFFFFF",
     "lighting": "平面無陰影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1585,7 +1632,8 @@
    "visual_dna": {
     "color_palette": "天藍#8ECAE6、綠#588157、白#FFFFFF",
     "lighting": "自然日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1618,7 +1666,8 @@
    "visual_dna": {
     "color_palette": "白#FFFFFF、藍#219EBC、橘#FB8500",
     "lighting": "冷調日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1651,7 +1700,8 @@
    "visual_dna": {
     "color_palette": "金#C9A227、深藍#14213D、白#FFFFFF",
     "lighting": "暖金聚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1684,7 +1734,8 @@
    "visual_dna": {
     "color_palette": "橘#F97316、米#FFF3D6、綠#43AA8B",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1718,7 +1769,8 @@
    "visual_dna": {
     "color_palette": "墨綠#123332、銀#C0C6CE、藍綠#2A9D8F",
     "lighting": "閃光派對光、虹彩反射"
-   }
+   },
+   "image_file": "images/bn_052.gif"
   },
   {
    "aspect_hint": {
@@ -1751,7 +1803,8 @@
    "visual_dna": {
     "color_palette": "黃#FFD23F、紅#C8102E、藍#1D6FB8",
     "lighting": "明亮平面棚光"
-   }
+   },
+   "image_file": "images/bn_053.jpg"
   },
   {
    "aspect_hint": {
@@ -1783,7 +1836,8 @@
    "visual_dna": {
     "color_palette": "紫#7B5EA7、木色#C89B6A、白#FFFFFF",
     "lighting": "柔和側光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1815,7 +1869,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、金#F2C14E、白#FFFFFF",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1847,7 +1902,8 @@
    "visual_dna": {
     "color_palette": "紅#D90429、白#FFFFFF、黑#222222",
     "lighting": "高對比棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1879,7 +1935,8 @@
    "visual_dna": {
     "color_palette": "米#EDE0D4、白#FFFFFF、灰#8D99AE",
     "lighting": "自然日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -1912,7 +1969,8 @@
    "visual_dna": {
     "color_palette": "藍#1D6FB8、紅#E63946、黃#FFC400",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": "images/bn_058.jpg"
   },
   {
    "aspect_hint": {
@@ -1944,7 +2002,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、金#F2C14E、白#FFFFFF",
     "lighting": "平面光"
-   }
+   },
+   "image_file": "images/bn_059.jpg"
   },
   {
    "aspect_hint": {
@@ -1977,7 +2036,8 @@
    "visual_dna": {
     "color_palette": "紅#A41623、金#D4A017、白#FFFFFF",
     "lighting": "暖色棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2009,7 +2069,8 @@
    "visual_dna": {
     "color_palette": "綠#2E7D5B、白#FFFFFF、黃#FFD166",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2041,7 +2102,8 @@
    "visual_dna": {
     "color_palette": "米#F4EAD5、棕#A98467、白#FFFFFF",
     "lighting": "柔和日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2073,7 +2135,8 @@
    "visual_dna": {
     "color_palette": "米#EDE0D4、灰#8D99AE、白#FFFFFF",
     "lighting": "柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2105,7 +2168,8 @@
    "visual_dna": {
     "color_palette": "白#FFFFFF、藍#3A86FF、灰#6C757D",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2138,7 +2202,8 @@
    "visual_dna": {
     "color_palette": "綠#14532D、白#FFFFFF、黑#222222",
     "lighting": "均勻棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2171,7 +2236,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、綠#2E7D5B、金#F2C14E",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2203,7 +2269,8 @@
    "visual_dna": {
     "color_palette": "黑#111111、白#FFFFFF、紅#E63946",
     "lighting": "側逆光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2235,7 +2302,8 @@
    "visual_dna": {
     "color_palette": "白#FFFFFF、藍#1D6FB8、灰#ADB5BD",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2267,7 +2335,8 @@
    "visual_dna": {
     "color_palette": "深藍#14213D、螢光黃#D9ED92、白#FFFFFF",
     "lighting": "夜景低光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2299,7 +2368,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、白#FFFFFF、黑#222222",
     "lighting": "高對比棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2330,7 +2400,8 @@
    "visual_dna": {
     "color_palette": "白#FFFFFF、藍#3A86FF、橘#FB8500",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2364,7 +2435,8 @@
    "visual_dna": {
     "color_palette": "紅#B91C1C、綠#14532D、金#F2C14E",
     "lighting": "派對暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2396,7 +2468,8 @@
    "visual_dna": {
     "color_palette": "藍#1D6FB8、白#FFFFFF、黑#222222",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2428,7 +2501,8 @@
    "visual_dna": {
     "color_palette": "粉#F7A8C4、白#FFFFFF、藍#8ECAE6",
     "lighting": "日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2460,7 +2534,8 @@
    "visual_dna": {
     "color_palette": "黑#222222、灰#6C757D、白#FFFFFF",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2493,7 +2568,8 @@
    "visual_dna": {
     "color_palette": "綠#14532D、紅#C8102E、白#FFFFFF",
     "lighting": "暖色棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2526,7 +2602,8 @@
    "visual_dna": {
     "color_palette": "黑#111111、灰#6C757D、紅#E63946",
     "lighting": "硬派側光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2558,7 +2635,8 @@
    "visual_dna": {
     "color_palette": "藍#1D6FB8、白#FFFFFF、灰#ADB5BD",
     "lighting": "自然日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2590,7 +2668,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、藍#8ECAE6、白#FFFFFF",
     "lighting": "高山日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2622,7 +2701,8 @@
    "visual_dna": {
     "color_palette": "米#F4EAD5、粉#F7C8D8、藍#8ECAE6",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2654,7 +2734,8 @@
    "visual_dna": {
     "color_palette": "白#FFFFFF、米#EDE0D4、灰#ADB5BD",
     "lighting": "柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2686,7 +2767,8 @@
    "visual_dna": {
     "color_palette": "黑#222222、白#FFFFFF、米#F4EAD5",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2718,7 +2800,8 @@
    "visual_dna": {
     "color_palette": "白#FFFFFF、綠#7BC47F、黑#222222",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2750,7 +2833,8 @@
    "visual_dna": {
     "color_palette": "紫#7B5EA7、紅#E63946、金#F2C14E",
     "lighting": "暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2782,7 +2866,8 @@
    "visual_dna": {
     "color_palette": "紫#5A189A、金#F2C14E、紅#C8102E",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2814,7 +2899,8 @@
    "visual_dna": {
     "color_palette": "紫#7B5EA7、藍#3A86FF、白#FFFFFF",
     "lighting": "科技棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2846,7 +2932,8 @@
    "visual_dna": {
     "color_palette": "紅#B91C1C、金#E8B33D、白#FFFFFF",
     "lighting": "暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2878,7 +2965,8 @@
    "visual_dna": {
     "color_palette": "紅#C8102E、橘#F9844A、金#FFD166",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2910,7 +2998,8 @@
    "visual_dna": {
     "color_palette": "紅#A41623、白#FFFFFF、灰#6C757D",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2942,7 +3031,8 @@
    "visual_dna": {
     "color_palette": "藍#1D6FB8、金#F2C14E、紅#C8102E",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -2974,7 +3064,8 @@
    "visual_dna": {
     "color_palette": "黃#FFD23F、橘#F9844A、白#FFFFFF",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3007,7 +3098,8 @@
    "visual_dna": {
     "color_palette": "天藍#BFE3F2、白#FFFFFF、橘#FB8500",
     "lighting": "日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3040,7 +3132,8 @@
    "visual_dna": {
     "color_palette": "橘#F9844A、米#FFF3D6、綠#7BC47F",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3072,7 +3165,8 @@
    "visual_dna": {
     "color_palette": "紅#C0392B、橘#F9844A、白#FFFFFF",
     "lighting": "暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3104,7 +3198,8 @@
    "visual_dna": {
     "color_palette": "藍#1D6FB8、黃#FFC400、白#FFFFFF",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3136,7 +3231,8 @@
    "visual_dna": {
     "color_palette": "黑#111111、金#C9A227、白#FFFFFF",
     "lighting": "高對比棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3168,7 +3264,8 @@
    "visual_dna": {
     "color_palette": "白#FFFFFF、綠#7BC47F、橘#FB8500",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3200,7 +3297,8 @@
    "visual_dna": {
     "color_palette": "紅#A41623、金#D4A017、白#FFFFFF",
     "lighting": "暖色棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3233,7 +3331,8 @@
    "visual_dna": {
     "color_palette": "橘#EE4D2D、白#FFFFFF、金#F2C14E",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3265,7 +3364,8 @@
    "visual_dna": {
     "color_palette": "黑#222222、紅#C8102E、金#F2C14E",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3297,7 +3397,8 @@
    "visual_dna": {
     "color_palette": "黑#222222、白#FFFFFF、紅#E63946",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3328,7 +3429,8 @@
    "visual_dna": {
     "color_palette": "米#F7E8C3、紅#C8102E、白#FFFFFF",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3361,7 +3463,8 @@
    "visual_dna": {
     "color_palette": "綠#14532D、白#FFFFFF、黃#FFD166",
     "lighting": "平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3393,7 +3496,8 @@
    "visual_dna": {
     "color_palette": "藍#8ECAE6、白#FFFFFF、粉#F7C8D8",
     "lighting": "平面冷光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3425,7 +3529,8 @@
    "visual_dna": {
     "color_palette": "紅#B91C1C、米#FFF3D6、金#D4A017",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3457,7 +3562,8 @@
    "visual_dna": {
     "color_palette": "深灰、粉紅、紅",
     "lighting": "棚拍硬光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3488,7 +3594,8 @@
    "visual_dna": {
     "color_palette": "黑、灰、紅",
     "lighting": "柔和棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3519,7 +3626,8 @@
    "visual_dna": {
     "color_palette": "淺灰、粉、紅",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3552,7 +3660,8 @@
    "visual_dna": {
     "color_palette": "紅、米白、金",
     "lighting": "棚拍均光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3583,7 +3692,8 @@
    "visual_dna": {
     "color_palette": "紅、黑、白",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3614,7 +3724,8 @@
    "visual_dna": {
     "color_palette": "米白、棕",
     "lighting": "自然柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3645,7 +3756,8 @@
    "visual_dna": {
     "color_palette": "白、灰",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3677,7 +3789,8 @@
    "visual_dna": {
     "color_palette": "米白、灰、橘",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3708,7 +3821,8 @@
    "visual_dna": {
     "color_palette": "米、白",
     "lighting": "柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3739,7 +3853,8 @@
    "visual_dna": {
     "color_palette": "白、藍、灰",
     "lighting": "均光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3770,7 +3885,8 @@
    "visual_dna": {
     "color_palette": "黑、螢光黃、白",
     "lighting": "戶外日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3801,7 +3917,8 @@
    "visual_dna": {
     "color_palette": "紅、白",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3832,7 +3949,8 @@
    "visual_dna": {
     "color_palette": "黃、綠",
     "lighting": "日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3864,7 +3982,8 @@
    "visual_dna": {
     "color_palette": "藍、白、紅",
     "lighting": "插畫平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3895,7 +4014,8 @@
    "visual_dna": {
     "color_palette": "白、藍",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3926,7 +4046,8 @@
    "visual_dna": {
     "color_palette": "灰、藍",
     "lighting": "街景日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3958,7 +4079,8 @@
    "visual_dna": {
     "color_palette": "黑、紅、黃",
     "lighting": "閃光燈感"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -3989,7 +4111,8 @@
    "visual_dna": {
     "color_palette": "白、黑",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4020,7 +4143,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4051,7 +4175,8 @@
    "visual_dna": {
     "color_palette": "灰、黑",
     "lighting": "戶外光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4082,7 +4207,8 @@
    "visual_dna": {
     "color_palette": "綠、藍",
     "lighting": "逆光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4113,7 +4239,8 @@
    "visual_dna": {
     "color_palette": "黑、橘",
     "lighting": "場館光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4144,7 +4271,8 @@
    "visual_dna": {
     "color_palette": "粉、灰",
     "lighting": "柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4176,7 +4304,8 @@
    "visual_dna": {
     "color_palette": "橘、白、紅",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4207,7 +4336,8 @@
    "visual_dna": {
     "color_palette": "橘、白、棕",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4238,7 +4368,8 @@
    "visual_dna": {
     "color_palette": "橘、黃、黑",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4269,7 +4400,8 @@
    "visual_dna": {
     "color_palette": "藍、白、紅",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4300,7 +4432,8 @@
    "visual_dna": {
     "color_palette": "白、藍",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4331,7 +4464,8 @@
    "visual_dna": {
     "color_palette": "紅、金",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4362,7 +4496,8 @@
    "visual_dna": {
     "color_palette": "白、紅",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4393,7 +4528,8 @@
    "visual_dna": {
     "color_palette": "白、粉",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4424,7 +4560,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4455,7 +4592,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4486,7 +4624,8 @@
    "visual_dna": {
     "color_palette": "灰、藍",
     "lighting": "戶外光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4517,7 +4656,8 @@
    "visual_dna": {
     "color_palette": "黃、藍",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4548,7 +4688,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4579,7 +4720,8 @@
    "visual_dna": {
     "color_palette": "黃、白",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4610,7 +4752,8 @@
    "visual_dna": {
     "color_palette": "藍、黃",
     "lighting": "插畫平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4641,7 +4784,8 @@
    "visual_dna": {
     "color_palette": "紅、金",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4672,7 +4816,8 @@
    "visual_dna": {
     "color_palette": "米、紅",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4704,7 +4849,8 @@
    "visual_dna": {
     "color_palette": "青綠、白",
     "lighting": "室內光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4735,7 +4881,8 @@
    "visual_dna": {
     "color_palette": "綠、白、粉",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4766,7 +4913,8 @@
    "visual_dna": {
     "color_palette": "粉、紫",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4797,7 +4945,8 @@
    "visual_dna": {
     "color_palette": "白、綠",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4828,7 +4977,8 @@
    "visual_dna": {
     "color_palette": "粉、白",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4859,7 +5009,8 @@
    "visual_dna": {
     "color_palette": "黃、粉",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4890,7 +5041,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4921,7 +5073,8 @@
    "visual_dna": {
     "color_palette": "粉、白",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4952,7 +5105,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -4983,7 +5137,8 @@
    "visual_dna": {
     "color_palette": "綠、白",
     "lighting": "棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5016,7 +5171,8 @@
    "visual_dna": {
     "color_palette": "深藍、黃、白",
     "lighting": "平面無光影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5048,7 +5204,8 @@
    "visual_dna": {
     "color_palette": "粉紅、米白、棕",
     "lighting": "插畫柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5081,7 +5238,8 @@
    "visual_dna": {
     "color_palette": "紅、深綠、金",
     "lighting": "棚拍高光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5114,7 +5272,8 @@
    "visual_dna": {
     "color_palette": "紅、金、米",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5145,7 +5304,8 @@
    "visual_dna": {
     "color_palette": "米白、燕麥、棕",
     "lighting": "柔和自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5177,7 +5337,8 @@
    "visual_dna": {
     "color_palette": "奶茶、棕、白",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5210,7 +5371,8 @@
    "visual_dna": {
     "color_palette": "紅、粉、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5242,7 +5404,8 @@
    "visual_dna": {
     "color_palette": "橘、黃、白",
     "lighting": "3D柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5274,7 +5437,8 @@
    "visual_dna": {
     "color_palette": "黃、橘、綠",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5306,7 +5470,8 @@
    "visual_dna": {
     "color_palette": "深藍、紅、白",
     "lighting": "插畫夜光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5338,7 +5503,8 @@
    "visual_dna": {
     "color_palette": "深藍黑、金、粉",
     "lighting": "低調聚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5371,7 +5537,8 @@
    "visual_dna": {
     "color_palette": "白、銀、淺藍",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5403,7 +5570,8 @@
    "visual_dna": {
     "color_palette": "紅、金",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5436,7 +5604,8 @@
    "visual_dna": {
     "color_palette": "暖橘、奶油、棕",
     "lighting": "插畫暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5468,7 +5637,8 @@
    "visual_dna": {
     "color_palette": "青綠、橘、白",
     "lighting": "3D明亮光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5500,7 +5670,8 @@
    "visual_dna": {
     "color_palette": "藍、白、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5533,7 +5704,8 @@
    "visual_dna": {
     "color_palette": "橘、紅、黃",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5565,7 +5737,8 @@
    "visual_dna": {
     "color_palette": "橘、奶油",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5596,7 +5769,8 @@
    "visual_dna": {
     "color_palette": "紅、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5629,7 +5803,8 @@
    "visual_dna": {
     "color_palette": "天空藍、白、橘",
     "lighting": "插畫日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5661,7 +5836,8 @@
    "visual_dna": {
     "color_palette": "白、藍、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5693,7 +5869,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5725,7 +5902,8 @@
    "visual_dna": {
     "color_palette": "深藍、白、暖黃",
     "lighting": "棚拍加光暈"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5757,7 +5935,8 @@
    "visual_dna": {
     "color_palette": "粉、紅、金",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5788,7 +5967,8 @@
    "visual_dna": {
     "color_palette": "紅、白、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5819,7 +5999,8 @@
    "visual_dna": {
     "color_palette": "棕、奶油",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5851,7 +6032,8 @@
    "visual_dna": {
     "color_palette": "粉、白、金",
     "lighting": "柔焦棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5882,7 +6064,8 @@
    "visual_dna": {
     "color_palette": "薄荷綠、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5914,7 +6097,8 @@
    "visual_dna": {
     "color_palette": "深藍、青、白",
     "lighting": "科技光暈"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5946,7 +6130,8 @@
    "visual_dna": {
     "color_palette": "橘、黃、白",
     "lighting": "3D柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -5979,7 +6164,8 @@
    "visual_dna": {
     "color_palette": "粉、奶油、綠",
     "lighting": "插畫日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6011,7 +6197,8 @@
    "visual_dna": {
     "color_palette": "藍、白、黃",
     "lighting": "插畫均光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6043,7 +6230,8 @@
    "visual_dna": {
     "color_palette": "橘、白、黃",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6076,7 +6264,8 @@
    "visual_dna": {
     "color_palette": "深綠、紅、金",
     "lighting": "插畫暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6109,7 +6298,8 @@
    "visual_dna": {
     "color_palette": "綠、橘、藍",
     "lighting": "插畫黃昏光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6141,7 +6331,8 @@
    "visual_dna": {
     "color_palette": "紅、金、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6173,7 +6364,8 @@
    "visual_dna": {
     "color_palette": "紅、金、深棕",
     "lighting": "食物棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6205,7 +6397,8 @@
    "visual_dna": {
     "color_palette": "綠、米白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6237,7 +6430,8 @@
    "visual_dna": {
     "color_palette": "橘、黃、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6268,7 +6462,8 @@
    "visual_dna": {
     "color_palette": "深藍、青",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6301,7 +6496,8 @@
    "visual_dna": {
     "color_palette": "深藍、金、白",
     "lighting": "插畫夜光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6333,7 +6529,8 @@
    "visual_dna": {
     "color_palette": "紅、黃、藍",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6365,7 +6562,8 @@
    "visual_dna": {
     "color_palette": "紅、金、奶油",
     "lighting": "插畫暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6397,7 +6595,8 @@
    "visual_dna": {
     "color_palette": "紅、白、金",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6429,7 +6628,8 @@
    "visual_dna": {
     "color_palette": "綠、白、黃",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6460,7 +6660,8 @@
    "visual_dna": {
     "color_palette": "白、藍、灰",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6491,7 +6692,8 @@
    "visual_dna": {
     "color_palette": "黑、藍、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6524,7 +6726,8 @@
    "visual_dna": {
     "color_palette": "紅、奶油、藍",
     "lighting": "插畫舞台光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6555,7 +6758,8 @@
    "visual_dna": {
     "color_palette": "白、藍、橘",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6587,7 +6791,8 @@
    "visual_dna": {
     "color_palette": "白、淺藍、綠",
     "lighting": "明亮棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6620,7 +6825,8 @@
    "visual_dna": {
     "color_palette": "紅、綠、金",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6652,7 +6858,8 @@
    "visual_dna": {
     "color_palette": "黃、橘、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6685,7 +6892,8 @@
    "visual_dna": {
     "color_palette": "紅、粉、白",
     "lighting": "均勻棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6717,7 +6925,8 @@
    "visual_dna": {
     "color_palette": "深藍、金、紅",
     "lighting": "點狀星光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6749,7 +6958,8 @@
    "visual_dna": {
     "color_palette": "金、米白",
     "lighting": "柔和反光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6781,7 +6991,8 @@
    "visual_dna": {
     "color_palette": "紅、白",
     "lighting": "高對比棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6814,7 +7025,8 @@
    "visual_dna": {
     "color_palette": "白、多彩",
     "lighting": "平面無陰影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6847,7 +7059,8 @@
    "visual_dna": {
     "color_palette": "蜜桃粉、白",
     "lighting": "柔和棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6878,7 +7091,8 @@
    "visual_dna": {
     "color_palette": "米白、粉",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6909,7 +7123,8 @@
    "visual_dna": {
     "color_palette": "多彩、白",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6941,7 +7156,8 @@
    "visual_dna": {
     "color_palette": "深綠、金、紅",
     "lighting": "暖色餐桌光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -6973,7 +7189,8 @@
    "visual_dna": {
     "color_palette": "藍、綠",
     "lighting": "平面漸層"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7005,7 +7222,8 @@
    "visual_dna": {
     "color_palette": "紅、金",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7036,7 +7254,8 @@
    "visual_dna": {
     "color_palette": "紅、金、綠",
     "lighting": "明亮棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7068,7 +7287,8 @@
    "visual_dna": {
     "color_palette": "多彩、米白",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7100,7 +7320,8 @@
    "visual_dna": {
     "color_palette": "綠、白、藍",
     "lighting": "日間自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7132,7 +7353,8 @@
    "visual_dna": {
     "color_palette": "藍、橘",
     "lighting": "平面拼貼"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7164,7 +7386,8 @@
    "visual_dna": {
     "color_palette": "白、灰藍",
     "lighting": "雪地自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7196,7 +7419,8 @@
    "visual_dna": {
     "color_palette": "橘、綠、米白",
     "lighting": "日間自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7228,7 +7452,8 @@
    "visual_dna": {
     "color_palette": "橘、紫",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7259,7 +7484,8 @@
    "visual_dna": {
     "color_palette": "青綠、白",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7291,7 +7517,8 @@
    "visual_dna": {
     "color_palette": "粉、金、白",
     "lighting": "3D渲染光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7322,7 +7549,8 @@
    "visual_dna": {
     "color_palette": "藍、米白",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7355,7 +7583,8 @@
    "visual_dna": {
     "color_palette": "深藍、金",
     "lighting": "煙火點光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7388,7 +7617,8 @@
    "visual_dna": {
     "color_palette": "粉、薄荷綠、白",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7420,7 +7650,8 @@
    "visual_dna": {
     "color_palette": "紅、綠、金",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7452,7 +7683,8 @@
    "visual_dna": {
     "color_palette": "米白、木色",
     "lighting": "室內自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7484,7 +7716,8 @@
    "visual_dna": {
     "color_palette": "紅、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7516,7 +7749,8 @@
    "visual_dna": {
     "color_palette": "紫、白",
     "lighting": "棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7547,7 +7781,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7578,7 +7813,8 @@
    "visual_dna": {
     "color_palette": "綠、白",
     "lighting": "棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7611,7 +7847,8 @@
    "visual_dna": {
     "color_palette": "青、白",
     "lighting": "雪地柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7643,7 +7880,8 @@
    "visual_dna": {
     "color_palette": "深綠、木色",
     "lighting": "自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7676,7 +7914,8 @@
    "visual_dna": {
     "color_palette": "淺藍、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7709,7 +7948,8 @@
    "visual_dna": {
     "color_palette": "淺藍、深藍",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7742,7 +7982,8 @@
    "visual_dna": {
     "color_palette": "紅、金",
     "lighting": "平面"
-   }
+   },
+   "image_file": "images/bn_241.jpg"
   },
   {
    "aspect_hint": {
@@ -7774,7 +8015,8 @@
    "visual_dna": {
     "color_palette": "黑、金、銀",
     "lighting": "平面金屬光澤"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7806,7 +8048,8 @@
    "visual_dna": {
     "color_palette": "米白、深灰",
     "lighting": "室內柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7838,7 +8081,8 @@
    "visual_dna": {
     "color_palette": "白、淺木色",
     "lighting": "晨光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7870,7 +8114,8 @@
    "visual_dna": {
     "color_palette": "白、木色",
     "lighting": "均勻室內光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7901,7 +8146,8 @@
    "visual_dna": {
     "color_palette": "紅、金",
     "lighting": "棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7932,7 +8178,8 @@
    "visual_dna": {
     "color_palette": "紅、金、綠",
     "lighting": "暖色光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7963,7 +8210,8 @@
    "visual_dna": {
     "color_palette": "米白、淺灰",
     "lighting": "柔和晨光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -7995,7 +8243,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "明亮棚拍"
-   }
+   },
+   "image_file": "images/bn_249.webp"
   },
   {
    "aspect_hint": {
@@ -8027,7 +8276,8 @@
    "visual_dna": {
     "color_palette": "粉、白",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": "images/bn_250.webp"
   },
   {
    "aspect_hint": {
@@ -8059,7 +8309,8 @@
    "visual_dna": {
     "color_palette": "粉、米白",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": "images/bn_251.webp"
   },
   {
    "aspect_hint": {
@@ -8091,7 +8342,8 @@
    "visual_dna": {
     "color_palette": "粉、白",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": "images/bn_252.webp"
   },
   {
    "aspect_hint": {
@@ -8123,7 +8375,8 @@
    "visual_dna": {
     "color_palette": "藍、橘、白",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8155,7 +8408,8 @@
    "visual_dna": {
     "color_palette": "藍、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8188,7 +8442,8 @@
    "visual_dna": {
     "color_palette": "白、藍、紅",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8220,7 +8475,8 @@
    "visual_dna": {
     "color_palette": "綠、白",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8252,7 +8508,8 @@
    "visual_dna": {
     "color_palette": "綠、白、橘",
     "lighting": "明亮棚拍加平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8285,7 +8542,8 @@
    "visual_dna": {
     "color_palette": "黑、紅、藍",
     "lighting": "低照度劇照光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8318,7 +8576,8 @@
    "visual_dna": {
     "color_palette": "深紫、洋紅、白",
     "lighting": "無光影平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8350,7 +8609,8 @@
    "visual_dna": {
     "color_palette": "深紫、粉、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8382,7 +8642,8 @@
    "visual_dna": {
     "color_palette": "深藍、青、暖黃",
     "lighting": "電影感側光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8413,7 +8674,8 @@
    "visual_dna": {
     "color_palette": "深藍、黑、白",
     "lighting": "棚拍反光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8446,7 +8708,8 @@
    "visual_dna": {
     "color_palette": "深藍、白、青",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8479,7 +8742,8 @@
    "visual_dna": {
     "color_palette": "黑、青、白",
     "lighting": "螢幕光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8511,7 +8775,8 @@
    "visual_dna": {
     "color_palette": "黑、青、灰",
     "lighting": "低照度"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8543,7 +8808,8 @@
    "visual_dna": {
     "color_palette": "黑、白、青",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8576,7 +8842,8 @@
    "visual_dna": {
     "color_palette": "粉紅、黑、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8608,7 +8875,8 @@
    "visual_dna": {
     "color_palette": "綠、黑、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8640,7 +8908,8 @@
    "visual_dna": {
     "color_palette": "黃、黑",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8672,7 +8941,8 @@
    "visual_dna": {
     "color_palette": "藍、白、金",
     "lighting": "遊戲CG光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8704,7 +8974,8 @@
    "visual_dna": {
     "color_palette": "灰、紅、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8736,7 +9007,8 @@
    "visual_dna": {
     "color_palette": "深藍、白、紅",
     "lighting": "插畫夜光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8768,7 +9040,8 @@
    "visual_dna": {
     "color_palette": "深藍、金、白",
     "lighting": "聚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8799,7 +9072,8 @@
    "visual_dna": {
     "color_palette": "紫、藍、粉",
     "lighting": "平面漸層"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8832,7 +9106,8 @@
    "visual_dna": {
     "color_palette": "深藍、黃、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8864,7 +9139,8 @@
    "visual_dna": {
     "color_palette": "白、藍、米",
     "lighting": "自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8897,7 +9173,8 @@
    "visual_dna": {
     "color_palette": "淺藍、深藍、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8928,7 +9205,8 @@
    "visual_dna": {
     "color_palette": "紫、藍、黃",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8961,7 +9239,8 @@
    "visual_dna": {
     "color_palette": "白、紅、藍",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -8993,7 +9272,8 @@
    "visual_dna": {
     "color_palette": "藍、白、橘",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9025,7 +9305,8 @@
    "visual_dna": {
     "color_palette": "藍、白、紅",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9057,7 +9338,8 @@
    "visual_dna": {
     "color_palette": "青、白、橘",
     "lighting": "日光"
-   }
+   },
+   "image_file": "images/bn_282.png"
   },
   {
    "aspect_hint": {
@@ -9089,7 +9371,8 @@
    "visual_dna": {
     "color_palette": "紫、粉、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": "images/bn_283.png"
   },
   {
    "aspect_hint": {
@@ -9121,7 +9404,8 @@
    "visual_dna": {
     "color_palette": "白、米、黑",
     "lighting": "窗邊自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9153,7 +9437,8 @@
    "visual_dna": {
     "color_palette": "米、粉、綠",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9185,7 +9470,8 @@
    "visual_dna": {
     "color_palette": "白、多色",
     "lighting": "日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9218,7 +9504,8 @@
    "visual_dna": {
     "color_palette": "白、米、藍",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9250,7 +9537,8 @@
    "visual_dna": {
     "color_palette": "米、木色、白",
     "lighting": "自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9282,7 +9570,8 @@
    "visual_dna": {
     "color_palette": "白、灰、綠",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9314,7 +9603,8 @@
    "visual_dna": {
     "color_palette": "米、紅、木色",
     "lighting": "暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9346,7 +9636,8 @@
    "visual_dna": {
     "color_palette": "紅、白、金",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9377,7 +9668,8 @@
    "visual_dna": {
     "color_palette": "白、粉、綠",
     "lighting": "柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9409,7 +9701,8 @@
    "visual_dna": {
     "color_palette": "米、紅、金",
     "lighting": "暖棚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9440,7 +9733,8 @@
    "visual_dna": {
     "color_palette": "木色、米、綠",
     "lighting": "窗光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9472,7 +9766,8 @@
    "visual_dna": {
     "color_palette": "深棕、金、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9504,7 +9799,8 @@
    "visual_dna": {
     "color_palette": "米、白、木色",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9535,7 +9831,8 @@
    "visual_dna": {
     "color_palette": "白、米、灰",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9566,7 +9863,8 @@
    "visual_dna": {
     "color_palette": "白、灰、藏青",
     "lighting": "均勻光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9598,7 +9896,8 @@
    "visual_dna": {
     "color_palette": "粉、白、紅",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9629,7 +9928,8 @@
    "visual_dna": {
     "color_palette": "白、多色",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9662,7 +9962,8 @@
    "visual_dna": {
     "color_palette": "桃紅、米、白",
     "lighting": "棚拍影子"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9695,7 +9996,8 @@
    "visual_dna": {
     "color_palette": "紅、黃、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9727,7 +10029,8 @@
    "visual_dna": {
     "color_palette": "紅、金、粉",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9759,7 +10062,8 @@
    "visual_dna": {
     "color_palette": "綠、白、橘",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9791,7 +10095,8 @@
    "visual_dna": {
     "color_palette": "白、綠、藍",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9824,7 +10129,8 @@
    "visual_dna": {
     "color_palette": "綠、黃、白",
     "lighting": "棚拍合成"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9856,7 +10162,8 @@
    "visual_dna": {
     "color_palette": "紫、金、白",
     "lighting": "合成光效"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9888,7 +10195,8 @@
    "visual_dna": {
     "color_palette": "黃、藍、紅",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -9920,7 +10228,8 @@
    "visual_dna": {
     "color_palette": "白、橘、綠",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_309.png"
   },
   {
    "aspect_hint": {
@@ -9952,7 +10261,8 @@
    "visual_dna": {
     "color_palette": "橘、白、紅",
     "lighting": "平面"
-   }
+   },
+   "image_file": "images/bn_310.png"
   },
   {
    "aspect_hint": {
@@ -9984,7 +10294,8 @@
    "visual_dna": {
     "color_palette": "米、綠、棕",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10018,7 +10329,8 @@
    "visual_dna": {
     "color_palette": "奶白、金、深棕",
     "lighting": "柔和棚拍逆光"
-   }
+   },
+   "image_file": "images/bn_312.jpg"
   },
   {
    "aspect_hint": {
@@ -10052,7 +10364,8 @@
    "visual_dna": {
     "color_palette": "粉、白、銀",
     "lighting": "高調柔光"
-   }
+   },
+   "image_file": "images/bn_313.jpg"
   },
   {
    "aspect_hint": {
@@ -10084,7 +10397,8 @@
    "visual_dna": {
     "color_palette": "正紅、白、膚色",
     "lighting": "明亮棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10117,7 +10431,8 @@
    "visual_dna": {
     "color_palette": "白、紅、金",
     "lighting": "冷調雪地反光"
-   }
+   },
+   "image_file": "images/bn_315.jpg"
   },
   {
    "aspect_hint": {
@@ -10150,7 +10465,8 @@
    "visual_dna": {
     "color_palette": "粉、紅、白",
     "lighting": "平面插畫光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10184,7 +10500,8 @@
    "visual_dna": {
     "color_palette": "深紅、金、粉",
     "lighting": "散景光暈"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10216,7 +10533,8 @@
    "visual_dna": {
     "color_palette": "紅、金、綠",
     "lighting": "舞台聚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10248,7 +10566,8 @@
    "visual_dna": {
     "color_palette": "金、紅、奶白",
     "lighting": "暖色棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10280,7 +10599,8 @@
    "visual_dna": {
     "color_palette": "紅、黑、金",
     "lighting": "舞台暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10314,7 +10634,8 @@
    "visual_dna": {
     "color_palette": "綠、紅、奶白",
     "lighting": "明亮平面光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10348,7 +10669,8 @@
    "visual_dna": {
     "color_palette": "天藍、白、綠",
     "lighting": "清透日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10380,7 +10702,8 @@
    "visual_dna": {
     "color_palette": "粉、白、棕",
     "lighting": "平面插畫光"
-   }
+   },
+   "image_file": "images/bn_323.jpg"
   },
   {
    "aspect_hint": {
@@ -10413,7 +10736,8 @@
    "visual_dna": {
     "color_palette": "黑、藍、紫",
     "lighting": "霓虹放射光"
-   }
+   },
+   "image_file": "images/bn_324.jpg"
   },
   {
    "aspect_hint": {
@@ -10446,7 +10770,8 @@
    "visual_dna": {
     "color_palette": "白、淺灰、藍",
     "lighting": "高調棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10479,7 +10804,8 @@
    "visual_dna": {
     "color_palette": "銀、白、黑",
     "lighting": "柔和棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10512,7 +10838,8 @@
    "visual_dna": {
     "color_palette": "銀、藍、白",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": "images/bn_327.jpg"
   },
   {
    "aspect_hint": {
@@ -10545,7 +10872,8 @@
    "visual_dna": {
     "color_palette": "藍、銀、白",
     "lighting": "明亮產品光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10578,7 +10906,8 @@
    "visual_dna": {
     "color_palette": "粉、藍、銀",
     "lighting": "均勻棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10611,7 +10940,8 @@
    "visual_dna": {
     "color_palette": "黑、金、深藍",
     "lighting": "低調戲劇光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10644,7 +10974,8 @@
    "visual_dna": {
     "color_palette": "深藍、白、橙",
     "lighting": "宇宙星光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10677,7 +11008,8 @@
    "visual_dna": {
     "color_palette": "紅、米白、木色",
     "lighting": "溫暖居家光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10711,7 +11043,8 @@
    "visual_dna": {
     "color_palette": "紅、綠、金",
     "lighting": "節慶暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10745,7 +11078,8 @@
    "visual_dna": {
     "color_palette": "白、銀、淺藍",
     "lighting": "冷調雪光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10778,7 +11112,8 @@
    "visual_dna": {
     "color_palette": "白、灰、藍",
     "lighting": "明亮棚拍"
-   }
+   },
+   "image_file": "images/bn_335.png"
   },
   {
    "aspect_hint": {
@@ -10810,7 +11145,8 @@
    "visual_dna": {
     "color_palette": "木色、黑、白",
     "lighting": "自然窗光"
-   }
+   },
+   "image_file": "images/bn_336.jpg"
   },
   {
    "aspect_hint": {
@@ -10842,7 +11178,8 @@
    "visual_dna": {
     "color_palette": "米白、黑、膚色",
     "lighting": "柔和棚拍"
-   }
+   },
+   "image_file": "images/bn_337.jpg"
   },
   {
    "aspect_hint": {
@@ -10875,7 +11212,8 @@
    "visual_dna": {
     "color_palette": "紅、綠、金",
     "lighting": "節慶亮光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -10908,7 +11246,8 @@
    "visual_dna": {
     "color_palette": "紫、藍、粉",
     "lighting": "漸層光暈"
-   }
+   },
+   "image_file": "images/bn_339.png"
   },
   {
    "aspect_hint": {
@@ -10941,7 +11280,8 @@
    "visual_dna": {
     "color_palette": "藍、白、灰",
     "lighting": "機艙日光"
-   }
+   },
+   "image_file": "images/bn_340.png"
   },
   {
    "aspect_hint": {
@@ -10975,7 +11315,8 @@
    "visual_dna": {
     "color_palette": "紅、黑、白",
     "lighting": "動感高對比光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11009,7 +11350,8 @@
    "visual_dna": {
     "color_palette": "銀、藍、白",
     "lighting": "明亮棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11043,7 +11385,8 @@
    "visual_dna": {
     "color_palette": "綠、白、金",
     "lighting": "明亮活動光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11077,7 +11420,8 @@
    "visual_dna": {
     "color_palette": "黑、紫、青",
     "lighting": "霓虹光"
-   }
+   },
+   "image_file": "images/bn_344.jpeg"
   },
   {
    "aspect_hint": {
@@ -11109,7 +11453,8 @@
    "visual_dna": {
     "color_palette": "白、灰、金",
     "lighting": "藝廊聚光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11141,7 +11486,8 @@
    "visual_dna": {
     "color_palette": "黑、白、藍",
     "lighting": "冷調棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11175,7 +11521,8 @@
    "visual_dna": {
     "color_palette": "紅、金、米白",
     "lighting": "平面設計光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11208,7 +11555,8 @@
    "visual_dna": {
     "color_palette": "橙、深藍、銀",
     "lighting": "夕陽逆光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11242,7 +11590,8 @@
    "visual_dna": {
     "color_palette": "深藍、白、紅",
     "lighting": "平面插畫光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11274,7 +11623,8 @@
    "visual_dna": {
     "color_palette": "紅、黑、灰",
     "lighting": "動感日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11306,7 +11656,8 @@
    "visual_dna": {
     "color_palette": "藍、黑、白",
     "lighting": "戶外日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11338,7 +11689,8 @@
    "visual_dna": {
     "color_palette": "深藍、白、銀",
     "lighting": "水面反光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11371,7 +11723,8 @@
    "visual_dna": {
     "color_palette": "奶白、粉、綠",
     "lighting": "平面插畫光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11403,7 +11756,8 @@
    "visual_dna": {
     "color_palette": "粉、白、黑",
     "lighting": "明亮棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11435,7 +11789,8 @@
    "visual_dna": {
     "color_palette": "黃、白、彩色",
     "lighting": "明亮活動光"
-   }
+   },
+   "image_file": "images/bn_355.jpg"
   },
   {
    "aspect_hint": {
@@ -11469,7 +11824,8 @@
    "visual_dna": {
     "color_palette": "藍、白、紅",
     "lighting": "城市日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11503,7 +11859,8 @@
    "visual_dna": {
     "color_palette": "綠、藍、橙",
     "lighting": "戶外日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11537,7 +11894,8 @@
    "visual_dna": {
     "color_palette": "粉、白、藍",
     "lighting": "青春日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11570,7 +11928,8 @@
    "visual_dna": {
     "color_palette": "紅、黑、白",
     "lighting": "動感棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11602,7 +11961,8 @@
    "visual_dna": {
     "color_palette": "紅、白、黑",
     "lighting": "高對比活動光"
-   }
+   },
+   "image_file": "images/bn_360.webp"
   },
   {
    "aspect_hint": {
@@ -11634,7 +11994,8 @@
    "visual_dna": {
     "color_palette": "米白、粉、藍",
     "lighting": "溫暖日光"
-   }
+   },
+   "image_file": "images/bn_361.webp"
   },
   {
    "aspect_hint": {
@@ -11666,7 +12027,8 @@
    "visual_dna": {
     "color_palette": "深綠、紅、金、白",
     "lighting": "暖色棚拍柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11697,7 +12059,8 @@
    "visual_dna": {
     "color_palette": "奶油白、粉、黃、藍",
     "lighting": "平面無光影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11728,7 +12091,8 @@
    "visual_dna": {
     "color_palette": "米白、棕、綠",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11759,7 +12123,8 @@
    "visual_dna": {
     "color_palette": "深藍、金、紅、白",
     "lighting": "夜空點光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11790,7 +12155,8 @@
    "visual_dna": {
     "color_palette": "白、紅、金",
     "lighting": "棚拍去背"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11821,7 +12187,8 @@
    "visual_dna": {
     "color_palette": "黃、橘、白",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": "images/bn_367.jpg"
   },
   {
    "aspect_hint": {
@@ -11852,7 +12219,8 @@
    "visual_dna": {
     "color_palette": "白、黑、紅",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -11883,7 +12251,8 @@
    "visual_dna": {
     "color_palette": "綠、藍、黃、白",
     "lighting": "平面等角無影"
-   }
+   },
+   "image_file": "images/bn_369.jpg"
   },
   {
    "aspect_hint": {
@@ -11914,7 +12283,8 @@
    "visual_dna": {
     "color_palette": "紅、金、黑、粉",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": "images/bn_370.jpg"
   },
   {
    "aspect_hint": {
@@ -11946,7 +12316,8 @@
    "visual_dna": {
     "color_palette": "米白、棕、紅",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": "images/bn_371.jpg"
   },
   {
    "aspect_hint": {
@@ -11975,7 +12346,8 @@
    "visual_dna": {
     "color_palette": "灰、白、藍",
     "lighting": "自然柔光"
-   }
+   },
+   "image_file": "images/bn_372.jpg"
   },
   {
    "aspect_hint": {
@@ -12004,7 +12376,8 @@
    "visual_dna": {
     "color_palette": "米色、白、黑",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": "images/bn_373.jpg"
   },
   {
    "aspect_hint": {
@@ -12035,7 +12408,8 @@
    "visual_dna": {
     "color_palette": "白、灰、粉",
     "lighting": "棚拍去背"
-   }
+   },
+   "image_file": "images/bn_374.jpg"
   },
   {
    "aspect_hint": {
@@ -12068,7 +12442,8 @@
    "visual_dna": {
     "color_palette": "粉紅、白、黑",
     "lighting": "無光影平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12100,7 +12475,8 @@
    "visual_dna": {
     "color_palette": "粉紅、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12133,7 +12509,8 @@
    "visual_dna": {
     "color_palette": "白、黑、綠",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12165,7 +12542,8 @@
    "visual_dna": {
     "color_palette": "綠、黃、米白",
     "lighting": "插畫柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12197,7 +12575,8 @@
    "visual_dna": {
     "color_palette": "紅、黃、白",
     "lighting": "棚拍亮光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12228,7 +12607,8 @@
    "visual_dna": {
     "color_palette": "黃、紅、棕",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12260,7 +12640,8 @@
    "visual_dna": {
     "color_palette": "紅、綠、白",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12291,7 +12672,8 @@
    "visual_dna": {
     "color_palette": "黑、金、紅",
     "lighting": "低調棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12322,7 +12704,8 @@
    "visual_dna": {
     "color_palette": "紅、白、金",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12354,7 +12737,8 @@
    "visual_dna": {
     "color_palette": "棕、紅、金",
     "lighting": "暖色棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12385,7 +12769,8 @@
    "visual_dna": {
     "color_palette": "紅、黃、棕",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12416,7 +12801,8 @@
    "visual_dna": {
     "color_palette": "金、紅、綠",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12447,7 +12833,8 @@
    "visual_dna": {
     "color_palette": "粉、綠、白",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12479,7 +12866,8 @@
    "visual_dna": {
     "color_palette": "米白、棕、綠",
     "lighting": "柔光攝影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12511,7 +12899,8 @@
    "visual_dna": {
     "color_palette": "綠、白、金",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12542,7 +12931,8 @@
    "visual_dna": {
     "color_palette": "紅、金、米白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_390.png"
   },
   {
    "aspect_hint": {
@@ -12573,7 +12963,8 @@
    "visual_dna": {
     "color_palette": "棕、白、橙",
     "lighting": "自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12604,7 +12995,8 @@
    "visual_dna": {
     "color_palette": "棕、金、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12635,7 +13027,8 @@
    "visual_dna": {
     "color_palette": "藍、白、粉",
     "lighting": "柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12666,7 +13059,8 @@
    "visual_dna": {
     "color_palette": "黃、藍、白",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12697,7 +13091,8 @@
    "visual_dna": {
     "color_palette": "紅、金、白",
     "lighting": "棚拍亮光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12728,7 +13123,8 @@
    "visual_dna": {
     "color_palette": "粉、紅、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12759,7 +13155,8 @@
    "visual_dna": {
     "color_palette": "黃、紅、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12790,7 +13187,8 @@
    "visual_dna": {
     "color_palette": "紅、黃、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12821,7 +13219,8 @@
    "visual_dna": {
     "color_palette": "紅、金",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12852,7 +13251,8 @@
    "visual_dna": {
     "color_palette": "紅、金、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12883,7 +13283,8 @@
    "visual_dna": {
     "color_palette": "綠、白、黃",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12914,7 +13315,8 @@
    "visual_dna": {
     "color_palette": "藍、白、橙",
     "lighting": "插畫柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12945,7 +13347,8 @@
    "visual_dna": {
     "color_palette": "綠、米白、棕",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -12976,7 +13379,8 @@
    "visual_dna": {
     "color_palette": "藍、白、黃",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13007,7 +13411,8 @@
    "visual_dna": {
     "color_palette": "黑、白、金",
     "lighting": "戲劇光"
-   }
+   },
+   "image_file": "images/bn_405.jpg"
   },
   {
    "aspect_hint": {
@@ -13038,7 +13443,8 @@
    "visual_dna": {
     "color_palette": "橙、紅、金",
     "lighting": "棚拍亮光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13069,7 +13475,8 @@
    "visual_dna": {
     "color_palette": "綠、白、黃",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13100,7 +13507,8 @@
    "visual_dna": {
     "color_palette": "黃、棕、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13131,7 +13539,8 @@
    "visual_dna": {
     "color_palette": "綠、米白、橙",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13162,7 +13571,8 @@
    "visual_dna": {
     "color_palette": "綠、白、黃",
     "lighting": "插畫柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13193,7 +13603,8 @@
    "visual_dna": {
     "color_palette": "藍、白、銀",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13224,7 +13635,8 @@
    "visual_dna": {
     "color_palette": "綠、白、黃",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13255,7 +13667,8 @@
    "visual_dna": {
     "color_palette": "藍、白、橙",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": "images/bn_413.jpg"
   },
   {
    "aspect_hint": {
@@ -13286,7 +13699,8 @@
    "visual_dna": {
     "color_palette": "綠、白、黃",
     "lighting": "棚拍亮光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13317,7 +13731,8 @@
    "visual_dna": {
     "color_palette": "藍、白、紅",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13348,7 +13763,8 @@
    "visual_dna": {
     "color_palette": "黃、綠、白",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13379,7 +13795,8 @@
    "visual_dna": {
     "color_palette": "深藍、紅、黃",
     "lighting": "插畫夜景光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13411,7 +13828,8 @@
    "visual_dna": {
     "color_palette": "白、紅、黑",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13442,7 +13860,8 @@
    "visual_dna": {
     "color_palette": "藍、白、金",
     "lighting": "插畫平光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13473,7 +13892,8 @@
    "visual_dna": {
     "color_palette": "藍、白、膚色",
     "lighting": "自然光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13504,7 +13924,8 @@
    "visual_dna": {
     "color_palette": "深藍、金、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13535,7 +13956,8 @@
    "visual_dna": {
     "color_palette": "藍、白、橙",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13566,7 +13988,8 @@
    "visual_dna": {
     "color_palette": "綠、白、藍",
     "lighting": "插畫柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13597,7 +14020,8 @@
    "visual_dna": {
     "color_palette": "橙、白、黑",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13628,7 +14052,8 @@
    "visual_dna": {
     "color_palette": "藍、白、紫",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13660,7 +14085,8 @@
    "visual_dna": {
     "color_palette": "紅、黃、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": "images/bn_426.jpg"
   },
   {
    "aspect_hint": {
@@ -13692,7 +14118,8 @@
    "visual_dna": {
     "color_palette": "米白、酒紅、黑",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_427.jpg"
   },
   {
    "aspect_hint": {
@@ -13724,7 +14151,8 @@
    "visual_dna": {
     "color_palette": "薄荷綠、白、黑",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_428.jpg"
   },
   {
    "aspect_hint": {
@@ -13757,7 +14185,8 @@
    "visual_dna": {
     "color_palette": "寶藍、紅、黑、黃、青",
     "lighting": "平面無光影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13789,7 +14218,8 @@
    "visual_dna": {
     "color_palette": "深藍、黑、紅、白",
     "lighting": "棚拍去背"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13821,7 +14251,8 @@
    "visual_dna": {
     "color_palette": "天藍、白、粉紅、黃",
     "lighting": "插畫平塗"
-   }
+   },
+   "image_file": "images/bn_431.jpg"
   },
   {
    "aspect_hint": {
@@ -13852,7 +14283,8 @@
    "visual_dna": {
     "color_palette": "黃、黑、紅",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13884,7 +14316,8 @@
    "visual_dna": {
     "color_palette": "黃、橘、藍、白",
     "lighting": "平面放射"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13917,7 +14350,8 @@
    "visual_dna": {
     "color_palette": "深藍、紅、金、白",
     "lighting": "棚拍加燈串光點"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13948,7 +14382,8 @@
    "visual_dna": {
     "color_palette": "粉紅、紅、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -13979,7 +14414,8 @@
    "visual_dna": {
     "color_palette": "綠、黃、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14011,7 +14447,8 @@
    "visual_dna": {
     "color_palette": "青綠、白、粉紅",
     "lighting": "棚拍均勻光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14043,7 +14480,8 @@
    "visual_dna": {
     "color_palette": "桃紅、黃、紫",
     "lighting": "煙火光點"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14074,7 +14512,8 @@
    "visual_dna": {
     "color_palette": "白、藍、粉紅",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14106,7 +14545,8 @@
    "visual_dna": {
     "color_palette": "米、橘、紅、藍",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_440.jpg"
   },
   {
    "aspect_hint": {
@@ -14137,7 +14577,8 @@
    "visual_dna": {
     "color_palette": "粉紅、紅、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14168,7 +14609,8 @@
    "visual_dna": {
     "color_palette": "米、棕、白",
     "lighting": "柔光棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14200,7 +14642,8 @@
    "visual_dna": {
     "color_palette": "白、綠、橘",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14232,7 +14675,8 @@
    "visual_dna": {
     "color_palette": "綠、橘、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14263,7 +14707,8 @@
    "visual_dna": {
     "color_palette": "米、紅、棕",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_445.jpg"
   },
   {
    "aspect_hint": {
@@ -14294,7 +14739,8 @@
    "visual_dna": {
     "color_palette": "綠、紅、金",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_446.jpg"
   },
   {
    "aspect_hint": {
@@ -14325,7 +14771,8 @@
    "visual_dna": {
     "color_palette": "白、藍、橘",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14356,7 +14803,8 @@
    "visual_dna": {
     "color_palette": "藍、黃、白",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14387,7 +14835,8 @@
    "visual_dna": {
     "color_palette": "藍、白、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14419,7 +14868,8 @@
    "visual_dna": {
     "color_palette": "紫、黃、白",
     "lighting": "平面光暈"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14450,7 +14900,8 @@
    "visual_dna": {
     "color_palette": "紅、金、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14481,7 +14932,8 @@
    "visual_dna": {
     "color_palette": "綠、黃、黑",
     "lighting": "漫畫平塗"
-   }
+   },
+   "image_file": "images/bn_452.webp"
   },
   {
    "aspect_hint": {
@@ -14512,7 +14964,8 @@
    "visual_dna": {
     "color_palette": "綠、白、木色",
     "lighting": "自然窗光"
-   }
+   },
+   "image_file": "images/bn_453.jpg"
   },
   {
    "aspect_hint": {
@@ -14544,7 +14997,8 @@
    "visual_dna": {
     "color_palette": "藍、粉紅、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14576,7 +15030,8 @@
    "visual_dna": {
     "color_palette": "紅、白、黑",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14608,7 +15063,8 @@
    "visual_dna": {
     "color_palette": "橘、紅、金",
     "lighting": "棚拍暖光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14639,7 +15095,8 @@
    "visual_dna": {
     "color_palette": "粉紅、紅、金",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14671,7 +15128,8 @@
    "visual_dna": {
     "color_palette": "紅、橘、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14702,7 +15160,8 @@
    "visual_dna": {
     "color_palette": "橘、黃、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14733,7 +15192,8 @@
    "visual_dna": {
     "color_palette": "藍、白、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14764,7 +15224,8 @@
    "visual_dna": {
     "color_palette": "紅、粉紅、白",
     "lighting": "放射光"
-   }
+   },
+   "image_file": "images/bn_461.jpg"
   },
   {
    "aspect_hint": {
@@ -14795,7 +15256,8 @@
    "visual_dna": {
     "color_palette": "綠、紅、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_462.jpg"
   },
   {
    "aspect_hint": {
@@ -14826,7 +15288,8 @@
    "visual_dna": {
     "color_palette": "奶油、紅、黑",
     "lighting": "平面"
-   }
+   },
+   "image_file": "images/bn_463.jpg"
   },
   {
    "aspect_hint": {
@@ -14858,7 +15321,8 @@
    "visual_dna": {
     "color_palette": "土黃、棕、綠",
     "lighting": "繪畫光影"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14890,7 +15354,8 @@
    "visual_dna": {
     "color_palette": "藍、白、黃",
     "lighting": "平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -14921,7 +15386,8 @@
    "visual_dna": {
     "color_palette": "紅、綠、白",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_466.jpg"
   },
   {
    "aspect_hint": {
@@ -14953,7 +15419,8 @@
    "visual_dna": {
     "color_palette": "紅、金、米",
     "lighting": "棚拍"
-   }
+   },
+   "image_file": "images/bn_467.jpg"
   },
   {
    "aspect_hint": {
@@ -14984,7 +15451,8 @@
    "visual_dna": {
     "color_palette": "藍、白、黃",
     "lighting": "日光場景"
-   }
+   },
+   "image_file": "images/bn_468.png"
   },
   {
    "aspect_hint": {
@@ -15015,7 +15483,8 @@
    "visual_dna": {
     "color_palette": "黑、白、灰",
     "lighting": "舞台光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15046,7 +15515,8 @@
    "visual_dna": {
     "color_palette": "紅、白、黑",
     "lighting": "等角平面"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15077,7 +15547,8 @@
    "visual_dna": {
     "color_palette": "多彩、黃、藍、紅",
     "lighting": "插畫平塗"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15109,7 +15580,8 @@
    "visual_dna": {
     "color_palette": "白、黑、灰",
     "lighting": "柔光棚拍"
-   }
+   },
+   "image_file": "images/bn_472.jpg"
   },
   {
    "aspect_hint": {
@@ -15140,7 +15612,8 @@
    "visual_dna": {
     "color_palette": "粉紅、藍、白",
     "lighting": "插畫日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15172,7 +15645,8 @@
    "visual_dna": {
     "color_palette": "米色、棕色、灰色",
     "lighting": "柔和自然光"
-   }
+   },
+   "image_file": "images/bn_474.jpg"
   },
   {
    "aspect_hint": {
@@ -15204,7 +15678,8 @@
    "visual_dna": {
     "color_palette": "明黃、紅色、金色",
     "lighting": "高明度棚拍光"
-   }
+   },
+   "image_file": "images/bn_475.jpg"
   },
   {
    "aspect_hint": {
@@ -15237,7 +15712,8 @@
    "visual_dna": {
     "color_palette": "紫色、粉紅、黃色",
     "lighting": "平面無陰影"
-   }
+   },
+   "image_file": "images/bn_476.jpg"
   },
   {
    "aspect_hint": {
@@ -15269,7 +15745,8 @@
    "visual_dna": {
     "color_palette": "橘色、金色、深棕",
     "lighting": "立體渲染光"
-   }
+   },
+   "image_file": "images/bn_477.jpg"
   },
   {
    "aspect_hint": {
@@ -15302,7 +15779,8 @@
    "visual_dna": {
     "color_palette": "奶油色、粉紅、金色",
     "lighting": "明亮柔光"
-   }
+   },
+   "image_file": "images/bn_478.jpg"
   },
   {
    "aspect_hint": {
@@ -15335,7 +15813,8 @@
    "visual_dna": {
     "color_palette": "粉紅、米色、白色",
     "lighting": "柔和自然光"
-   }
+   },
+   "image_file": "images/bn_479.jpg"
   },
   {
    "aspect_hint": {
@@ -15367,7 +15846,8 @@
    "visual_dna": {
     "color_palette": "米白、淺棕",
     "lighting": "室內柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15400,7 +15880,8 @@
    "visual_dna": {
     "color_palette": "白色、綠色、淺藍",
     "lighting": "乾淨棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15432,7 +15913,8 @@
    "visual_dna": {
     "color_palette": "白色、奶油色、淺綠",
     "lighting": "窗邊自然光"
-   }
+   },
+   "image_file": "images/bn_482.jpg"
   },
   {
    "aspect_hint": {
@@ -15464,7 +15946,8 @@
    "visual_dna": {
     "color_palette": "米色、焦糖色、白色",
     "lighting": "暖色棚拍光"
-   }
+   },
+   "image_file": "images/bn_483.jpg"
   },
   {
    "aspect_hint": {
@@ -15496,7 +15979,8 @@
    "visual_dna": {
     "color_palette": "藍色、白色",
     "lighting": "戶外日光"
-   }
+   },
+   "image_file": "images/bn_484.png"
   },
   {
    "aspect_hint": {
@@ -15528,7 +16012,8 @@
    "visual_dna": {
     "color_palette": "紅色、黃色、黑色",
     "lighting": "平面設計"
-   }
+   },
+   "image_file": "images/bn_485.jpg"
   },
   {
    "aspect_hint": {
@@ -15560,7 +16045,8 @@
    "visual_dna": {
     "color_palette": "橘色、黑色",
     "lighting": "高對比棚拍光"
-   }
+   },
+   "image_file": "images/bn_486.jpg"
   },
   {
    "aspect_hint": {
@@ -15592,7 +16078,8 @@
    "visual_dna": {
     "color_palette": "淺藍、白色、粉紅",
     "lighting": "明亮柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15625,7 +16112,8 @@
    "visual_dna": {
     "color_palette": "金色、白色、米色",
     "lighting": "柔和棚拍光"
-   }
+   },
+   "image_file": "images/bn_488.webp"
   },
   {
    "aspect_hint": {
@@ -15658,7 +16146,8 @@
    "visual_dna": {
     "color_palette": "藍色、白色",
     "lighting": "明亮棚拍光"
-   }
+   },
+   "image_file": "images/bn_489.webp"
   },
   {
    "aspect_hint": {
@@ -15690,7 +16179,8 @@
    "visual_dna": {
     "color_palette": "紅色、白色、黑色",
     "lighting": "平面棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15722,7 +16212,8 @@
    "visual_dna": {
     "color_palette": "紅色、白色",
     "lighting": "情境自然光"
-   }
+   },
+   "image_file": "images/bn_491.jpg"
   },
   {
    "aspect_hint": {
@@ -15754,7 +16245,8 @@
    "visual_dna": {
     "color_palette": "紅色、金色、深綠",
     "lighting": "暖色餐桌光"
-   }
+   },
+   "image_file": "images/bn_492.jpg"
   },
   {
    "aspect_hint": {
@@ -15787,7 +16279,8 @@
    "visual_dna": {
     "color_palette": "米色、綠色、橘色",
     "lighting": "平面棚拍光"
-   }
+   },
+   "image_file": "images/bn_493.jpg"
   },
   {
    "aspect_hint": {
@@ -15820,7 +16313,8 @@
    "visual_dna": {
     "color_palette": "青綠、白色、黃色",
     "lighting": "平面設計"
-   }
+   },
+   "image_file": "images/bn_494.jpg"
   },
   {
    "aspect_hint": {
@@ -15853,7 +16347,8 @@
    "visual_dna": {
     "color_palette": "青綠、白色",
     "lighting": "柔和反光"
-   }
+   },
+   "image_file": "images/bn_495.jpg"
   },
   {
    "aspect_hint": {
@@ -15886,7 +16381,8 @@
    "visual_dna": {
     "color_palette": "薄荷綠、白色",
     "lighting": "柔和反光"
-   }
+   },
+   "image_file": "images/bn_496.jpg"
   },
   {
    "aspect_hint": {
@@ -15918,7 +16414,8 @@
    "visual_dna": {
     "color_palette": "紅色、金色、米色",
     "lighting": "暖色棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -15951,7 +16448,8 @@
    "visual_dna": {
     "color_palette": "紅色、奶油色",
     "lighting": "平面棚拍光"
-   }
+   },
+   "image_file": "images/bn_498.png"
   },
   {
    "aspect_hint": {
@@ -15983,7 +16481,8 @@
    "visual_dna": {
     "color_palette": "深紅、金色、白色",
     "lighting": "平面設計"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16015,7 +16514,8 @@
    "visual_dna": {
     "color_palette": "紅色、金色",
     "lighting": "棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16047,7 +16547,8 @@
    "visual_dna": {
     "color_palette": "深藍、橘色、白色",
     "lighting": "食物攝影光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16079,7 +16580,8 @@
    "visual_dna": {
     "color_palette": "紅色、米色、綠色",
     "lighting": "暖色食物光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16111,7 +16613,8 @@
    "visual_dna": {
     "color_palette": "深綠、橘紅、米色",
     "lighting": "暖色餐桌光"
-   }
+   },
+   "image_file": "images/bn_503.jpg"
   },
   {
    "aspect_hint": {
@@ -16144,7 +16647,8 @@
    "visual_dna": {
     "color_palette": "紅色、米色、綠色",
     "lighting": "暖色食物光"
-   }
+   },
+   "image_file": "images/bn_504.jpg"
   },
   {
    "aspect_hint": {
@@ -16177,7 +16681,8 @@
    "visual_dna": {
     "color_palette": "淺綠、米色、橘色",
     "lighting": "平面插畫"
-   }
+   },
+   "image_file": "images/bn_505.jpg"
   },
   {
    "aspect_hint": {
@@ -16210,7 +16715,8 @@
    "visual_dna": {
     "color_palette": "粉紅、白色、黃色",
     "lighting": "明亮棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16243,7 +16749,8 @@
    "visual_dna": {
     "color_palette": "淺藍、粉紅、黃色",
     "lighting": "平面設計"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16276,7 +16783,8 @@
    "visual_dna": {
     "color_palette": "紅色、綠色、米色",
     "lighting": "平面拼貼光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16309,7 +16817,8 @@
    "visual_dna": {
     "color_palette": "藍色、白色",
     "lighting": "戶外日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16342,7 +16851,8 @@
    "visual_dna": {
     "color_palette": "紅色、綠色、金色",
     "lighting": "節慶棚拍光"
-   }
+   },
+   "image_file": "images/bn_510.jpg"
   },
   {
    "aspect_hint": {
@@ -16375,7 +16885,8 @@
    "visual_dna": {
     "color_palette": "米色、紅色、金色",
     "lighting": "明亮棚拍光"
-   }
+   },
+   "image_file": "images/bn_511.jpg"
   },
   {
    "aspect_hint": {
@@ -16408,7 +16919,8 @@
    "visual_dna": {
     "color_palette": "深藍、白色、橘色",
     "lighting": "戶外日光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16441,7 +16953,8 @@
    "visual_dna": {
     "color_palette": "紅色、綠色、白色",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": "images/bn_513.jpg"
   },
   {
    "aspect_hint": {
@@ -16474,7 +16987,8 @@
    "visual_dna": {
     "color_palette": "米色、棕色、白色",
     "lighting": "棚拍光"
-   }
+   },
+   "image_file": "images/bn_514.jpg"
   },
   {
    "aspect_hint": {
@@ -16507,7 +17021,8 @@
    "visual_dna": {
     "color_palette": "橘色、米色、紅色",
     "lighting": "明亮棚拍光"
-   }
+   },
+   "image_file": "images/bn_515.jpeg"
   },
   {
    "aspect_hint": {
@@ -16540,7 +17055,8 @@
    "visual_dna": {
     "color_palette": "橘色、白色、紅色",
     "lighting": "棚拍柔光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16573,7 +17089,8 @@
    "visual_dna": {
     "color_palette": "綠色、米色、橘色",
     "lighting": "柔和棚拍光"
-   }
+   },
+   "image_file": null
   },
   {
    "aspect_hint": {
@@ -16606,10 +17123,12 @@
    "visual_dna": {
     "color_palette": "深綠、米色、藍色",
     "lighting": "戶外日光"
-   }
+   },
+   "image_file": null
   }
  ],
  "exported_at": "2026-12-31",
  "total": 518,
- "with_preview_url": 115
+ "with_preview_url": 115,
+ "with_local_image": 90
 }
